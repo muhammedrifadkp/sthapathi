@@ -1,0 +1,134 @@
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Headings */
+.container h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+/* Status messages */
+.status-msg {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #e0f3ff;
+  color: #0077cc;
+  font-weight: bold;
+}
+
+/* Form */
+.career-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #0077cc;
+  box-shadow: 0 0 5px rgba(0,119,204,0.3);
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 3px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn.primary {
+  background-color: #0077cc;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background-color: #005fa3;
+}
+
+.btn.neutral {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.btn.neutral:hover {
+  background-color: #e0e0e0;
+}
+
+/* Job table */
+.job-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.job-table th,
+.job-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+  vertical-align: top;
+}
+
+.job-table th {
+  background-color: #f7f7f7;
+  font-weight: 600;
+  color: black;
+}
+
+.job-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.job-table tr:hover {
+  background-color: #f1f9ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .job-table th, .job-table td {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}

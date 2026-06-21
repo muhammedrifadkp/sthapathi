@@ -1,0 +1,43 @@
+.add-service-form {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.add-service-form textarea,
+.add-service-form input[type="file"] {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  resize: vertical;
+  font-size: 1rem;
+}
+.addservice{
+    margin-left: 400px;
+    margin-top: 90px;
+}
+.main-service{
+    height: 300px;
+}
+
+.add-service-form button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #2d7ff9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-service-form button:hover {
+  background: #145de0;
+}

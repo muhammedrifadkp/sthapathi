@@ -1,0 +1,104 @@
+.edit-product-form {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.edit-product-form h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.edit-product-form input[type="text"],
+.edit-product-form input[type="file"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+input{
+  padding: 5px;
+}
+
+.edit-product-form button {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.edit-product-form button:hover {
+  background-color: #555;
+}
+
+/* ===== Image Preview Sections ===== */
+.image-section,
+.gallery-section {
+  margin-top: 20px;
+}
+
+/* ===== Set fixed preview size ===== */
+.image-preview img,
+.gallery-preview img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+  display: block;
+}
+
+/* ===== Gallery Preview Layout ===== */
+.gallery-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* ===== Remove Image Button ===== */
+.img-box {
+  position: relative;
+}
+
+.img-box button {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: crimson;
+  border: none;
+  color: white;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 500px) {
+  .edit-product-form {
+    padding: 15px;
+  }
+
+  .image-preview img,
+  .gallery-preview img {
+    width: 100%;
+    height: auto;
+  }
+}

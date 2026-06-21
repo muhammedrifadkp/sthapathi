@@ -1,0 +1,54 @@
+/* Base admin layout */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Content beside sidebar */
+.admin-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f9f9f9;
+  overflow-x: auto;
+}
+
+/* Heading styles */
+.admin-content h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.admin-content p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* === Responsive: ≤768px === */
+@media (max-width: 768px) {
+  .admin-container {
+    flex-direction: column;
+  }
+
+  .admin-content {
+    padding: 15px;
+  }
+
+  .admin-content h1 {
+    font-size: 24px;
+  }
+}
+
+/* === Extra Small Screens: ≤320px === */
+@media (max-width: 320px) {
+  .admin-content {
+    padding: 10px;
+  }
+
+  .admin-content h1 {
+    font-size: 20px;
+  }
+
+  .admin-content p {
+    font-size: 14px;
+  }
+}

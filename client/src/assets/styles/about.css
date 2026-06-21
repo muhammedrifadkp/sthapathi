@@ -1,0 +1,239 @@
+/* ========= ANIMATIONS ========= */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ========= SECTION BASE STYLES ========= */
+.welcome {
+  padding: 40px 20px;
+  background: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  animation: fadeInUp 1s ease forwards;
+}
+
+/* ========= TITLES ========= */
+.about-titles {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: #7cc300;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  animation: slideIn 1s ease-out;
+}
+/* .academics-section{
+    width: 1600px   ;
+} */
+
+.section-title {
+  font-size: 38px;
+  color: #7cc300;
+  text-align: center;
+  margin: 50px 0 25px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+/* ========= IMAGES ========= */
+.welcome-image,
+.about-signature {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.welcome-img {
+  width: 100%;
+  max-width: 800px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.about-signature img {
+  width: 100%;
+  max-width: 990px;
+  height: auto;
+  border-radius: 10px;
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+/* ========= CONTENT ========= */
+.welcome-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+
+.about-bullets h6 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.about-bullets p {
+  position: relative;
+  padding-left: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.about-bullets p::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #7cc300;
+  font-size: 20px;
+}
+
+/* ========= SKILLS LIST ========= */
+.skills-list {
+  list-style: none;
+  padding-left: 0;
+  max-width: 900px;
+  margin: 20px auto;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.skills-list li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.skills-list .dot {
+  color: #7cc300;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+/* ========= RESPONSIVE DESIGN ========= */
+@media (max-width: 768px) {
+  .about-titles {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .welcome-img {
+    height: 320px;
+  }
+
+  .about-bullets p,
+  .skills-list li {
+    font-size: 14.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-titles {
+    font-size: 24px;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .welcome-img {
+    height: 250px;
+  }
+
+  .about-signature img {
+    height: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 320px) {
+  .welcome {
+    padding: 20px 10px;
+  }
+
+  .about-titles {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    margin: 30px 0 20px;
+  }
+
+  .welcome-img {
+    height: 200px;
+  }
+
+  .about-bullets h6 {
+    font-size: 15px;
+  }
+
+  .about-bullets p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .skills-list li {
+    font-size: 13px;
+  }
+
+  .skills-list .dot {
+    font-size: 16px;
+  }
+}
+.academics-section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 18px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+/* Responsive for tablets */
+@media (max-width: 768px) {
+  .academics-section {
+    padding: 15px;
+    font-size: 16px;
+  }
+}
+
+/* Responsive for phones */
+@media (max-width: 480px) {
+  .academics-section {
+    padding: 10px;
+    font-size: 15px;
+  }
+}
+
+/* Responsive for small phones (320px) */
+@media (max-width: 320px) {
+  .academics-section {
+    padding: 8px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,170 @@
+.why-choose-modern {
+  padding: 60px 70px;
+  background: #f9f9f9;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  color: #71b300;
+  margin-bottom: 40px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-item {
+  background: white;
+  border-radius: 16px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: zoomIn 0.6s ease forwards;
+  opacity: 0;
+}
+
+.card-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-item .icon {
+  font-size: 2.5rem;
+  color: #5a9100;
+  margin-bottom: 15px;
+}
+
+.card-item h3 {
+  font-size: 1.3rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.card-item p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Entry animation */
+@keyframes zoomIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ✅ Responsive Design for Small Screens */
+/* @media (max-width: 768px) {
+  .why-choose-modern {
+    padding: 40px 15px;
+    width: 100px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .card-item {
+    padding: 25px 15px;
+    width: auto;
+  }
+
+  .card-item .icon {
+    font-size: 2rem;
+    width: auto;
+  }
+
+  .card-item h3 {
+    font-size: 1.1rem;
+        width: auto;
+
+  }
+
+  .card-item p {
+    font-size: 0.9rem;
+        width: auto;
+
+  }
+
+} */
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.8rem;
+    
+  }
+
+  .card-item {
+    padding: 20px 12px;
+  }
+
+  .cards-grid {
+    gap: 20px;
+        width: auto;
+
+  }
+}
+  /* Existing styles assumed: .why-choose-modern, .section-title, .cards-grid, .card-item, etc. */
+
+@media (max-width: 768px) {
+  .why-choose-modern {
+    padding: 40px 15px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card-item {
+    padding: 20px 15px;
+    text-align: center;
+  }
+
+  .card-item h3 {
+    font-size: 18px;
+  }
+
+  .card-item p {
+    font-size: 14px;
+  }
+
+  .icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 20px;
+  }
+
+  .icon {
+    font-size: 26px;
+  }
+
+  .card-item h3 {
+    font-size: 16px;
+  }
+
+  .card-item p {
+    font-size: 13px;
+  }
+}

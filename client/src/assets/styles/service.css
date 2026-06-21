@@ -1,0 +1,134 @@
+/* Global Section Styling */
+.background-section {
+  position: relative;
+  padding: 60px 20px;
+  color: #fff;
+  overflow: hidden;
+}
+
+.section-overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-size: cover;
+  background-position: center;
+  padding: 190px 20px;
+  border-radius: 12px;
+  /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); */
+  transition: all 0.4s ease;
+}
+
+.section-box {
+  display: flex;
+  flex-direction: row;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 1200px;
+  width: 100%;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.section-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.section-image img:hover {
+  transform: scale(1.03);
+}
+
+.section-text {
+  flex: 1;
+}
+
+.section-text h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffd700;
+}
+
+.section-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* Background image overlays */
+.bg3{
+      background-image: url('../images/service/vasthu-bg.jpg'); /* Replace with your background */
+       background-size: cover;
+  background-position: center;
+
+}
+.bg2{
+      background-image: url('../images/service/interior-bg.jpg'); /* Replace with your background */
+       background-size: cover;
+  background-position: center;
+
+}
+.bg1{
+      background-image: url('../images/bg.jpg'); /* Replace with your background */
+       background-size: cover;
+  background-position: center;
+
+}
+.bg4{
+        background-image: url('../images/service/floor-coat.jpg'); /* Replace with your background */
+         background-size: cover;
+  background-position: center;
+
+}
+.bg5{
+        background-image: url('../images/service/water-proofing.webp'); /* Replace with your background */
+         background-size: cover;
+  background-position: center;
+
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .section-box {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .section-text h3 {
+    font-size: 22px;
+  }
+
+  .section-text p {
+    font-size: 15px;
+  }
+
+  .section-image img {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .background-section {
+    padding: 40px 10px;
+  }
+
+  .section-box {
+    padding: 15px;
+  }
+
+  .section-text h3 {
+    font-size: 20px;
+  }
+
+  .section-text p {
+    font-size: 14px;
+  }
+}

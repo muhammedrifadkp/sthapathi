@@ -1,0 +1,290 @@
+.admin-review-table {
+  max-width: 1500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.admin-review-table h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.edit-btn{
+  padding: 10px;
+  border: none;
+  background-color: #3e9d41;
+}
+.delete-btn{
+  padding: 10px;
+  border: none;
+  background-color: red;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+thead {
+  background: #4CAF50;
+  color: white;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+@media (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  tr {
+    margin-bottom: 15px;
+  }
+
+  td {
+    padding-left: 50%;
+    position: relative;
+  }
+
+  td::before {
+    position: absolute;
+    left: 15px;
+    top: 12px;
+    white-space: nowrap;
+    font-weight: bold;
+  }
+
+  td:nth-of-type(1)::before { content: "Client"; }
+  td:nth-of-type(2)::before { content: "Rating"; }
+  td:nth-of-type(3)::before { content: "Review"; }
+  td:nth-of-type(4)::before { content: "Date"; }
+}
+.review-form,
+.review-list {
+  max-width: 1500px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.review-form h2,
+.review-list h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.review-form input,
+.review-form textarea,
+.review-form button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.review-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.review-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.review-button:hover {
+  background-color: #45a049;
+}
+
+.review-button.delete {
+  background-color: #e74c3c;
+}
+
+.review-button.delete:hover {
+  background-color: #c0392b;
+}
+
+.review-card {
+  background: white;
+  border-left: 5px solid #4CAF50;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.review-card h4 {
+  margin: 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.review-card p {
+  margin-top: 5px;
+  color: #666;
+}
+
+.review-card button {
+  margin-top: 10px;
+  margin-right: 10px;
+}
+
+/* === Mobile & Small Screen Responsive (320px+) === */
+@media (max-width: 600px) {
+  .review-form,
+  .review-list {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .review-card {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .review-button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .review-card button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+.review-button.delete {
+  background-color: #e74c3c;
+}
+
+.review-button.delete:hover {
+  background-color: #c0392b;
+}
+/* === FORM & CONTAINER === */
+.review-form,
+.review-list {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* === TITLES === */
+.review-form h2,
+.review-list h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* === INPUTS === */
+.review-input,
+.review-textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* === TEXTAREA === */
+.review-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* === BUTTONS === */
+.review-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.review-button:hover {
+  background-color: #3e9d41;
+}
+
+/* === DELETE BUTTON STYLE === */
+.review-button.delete {
+  background-color: #e74c3c;
+}
+
+.review-button.delete:hover {
+  background-color: #c0392b;
+}
+
+/* === REVIEW CARD === */
+.review-card {
+  background: #fff;
+  border-left: 4px solid #4CAF50;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.review-card h4 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #333;
+}
+
+.review-card p {
+  color: #555;
+  font-size: 15px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 600px) {
+  .review-form,
+  .review-list {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .review-card {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .review-button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .review-card button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+

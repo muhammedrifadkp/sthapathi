@@ -1,0 +1,71 @@
+/* === Base Layout === */
+.admin-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.admin-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  width: 100%;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 1000vh;
+  width: 220px;
+  background-color: #1e1e2f;
+  color: #fff;
+  padding: 20px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+/* === Responsive: ≤ 320px === */
+@media (max-width: 320px) {
+  .admin-body {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 180px;
+    padding: 15px 10px;
+    position: absolute;
+    top: 60px; /* adjust if you have a topbar */
+    left: 0;
+    height: calc(100vh - 60px);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 999;
+  }
+
+  .sidebar.show {
+    transform: translateX(0);
+  }
+
+  .sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .sidebar a {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+
+  .admin-content {
+    padding: 15px;
+    font-size: 14px;
+  }
+}
